@@ -6,6 +6,6 @@ one text
 
 ssafgsd
 
-and inline math is \[r^r \frac{1}{2}\] \\(inline\\) and \\[display\\]
+and inline math is \[r^r \frac{1}{2}\] \\(inline\\) and \\[display\\] and \(inline\)
 
 some text
